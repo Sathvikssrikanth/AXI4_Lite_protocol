@@ -1,4 +1,6 @@
 //Testbench acting as a Master for AXI lite. Connecting AXI BRAM Slave with BRAM Memory
+// 1. Writes to the memory
+// 2. Reads back from the same address 
 
 module m_axi_bram;
 
